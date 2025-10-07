@@ -1,0 +1,24 @@
+.block {
+  display: flex;
+  width: 30px;
+  background-color: rgba(255, 0, 0, 0.7);
+  border:solid 5px rgb(166, 1, 1);
+  border-radius: 8px;
+  align-items: center;
+}
+p {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+}
+.blockContainer {
+  display: flex;
+  height: 80vh;
+  flex-direction: column;
+  gap: 5px ;
+}
+.content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
